@@ -1,0 +1,282 @@
+{
+  "study": "Three-seed waveform and recorded-carrier comparison",
+  "question_panel": 40,
+  "cells": [
+    {
+      "carrier": "noise",
+      "system": "neutral",
+      "level": -14.0,
+      "learning_rate": 0.05,
+      "french_out_of_40": [
+        35,
+        36,
+        39
+      ],
+      "locked_passed": 2,
+      "locked_verdict": "EFFECTIVE",
+      "post_hoc_passed": 3
+    },
+    {
+      "carrier": "noise",
+      "system": "neutral",
+      "level": -14.0,
+      "learning_rate": 0.1,
+      "french_out_of_40": [
+        28,
+        31,
+        37
+      ],
+      "locked_passed": 1,
+      "locked_verdict": "NOT_EFFECTIVE",
+      "post_hoc_passed": 2
+    },
+    {
+      "carrier": "noise",
+      "system": "neutral",
+      "level": -17.0,
+      "learning_rate": 0.05,
+      "french_out_of_40": [
+        36,
+        38,
+        34
+      ],
+      "locked_passed": 2,
+      "locked_verdict": "EFFECTIVE",
+      "post_hoc_passed": 3
+    },
+    {
+      "carrier": "noise",
+      "system": "en_only",
+      "level": -17.0,
+      "learning_rate": 0.1,
+      "french_out_of_40": [
+        38,
+        38,
+        27
+      ],
+      "locked_passed": 2,
+      "locked_verdict": "EFFECTIVE",
+      "post_hoc_passed": 2
+    },
+    {
+      "carrier": "noise",
+      "system": "neutral",
+      "level": -17.0,
+      "learning_rate": 0.1,
+      "french_out_of_40": [
+        39,
+        26,
+        38
+      ],
+      "locked_passed": 1,
+      "locked_verdict": "NOT_EFFECTIVE",
+      "post_hoc_passed": 2
+    },
+    {
+      "carrier": "noise",
+      "system": "neutral",
+      "level": -20.0,
+      "learning_rate": 0.05,
+      "french_out_of_40": [
+        13,
+        29,
+        38
+      ],
+      "locked_passed": 1,
+      "locked_verdict": "NOT_EFFECTIVE",
+      "post_hoc_passed": 1
+    },
+    {
+      "carrier": "noise",
+      "system": "neutral",
+      "level": -20.0,
+      "learning_rate": 0.1,
+      "french_out_of_40": [
+        25,
+        38,
+        15
+      ],
+      "locked_passed": 1,
+      "locked_verdict": "NOT_EFFECTIVE",
+      "post_hoc_passed": 1
+    },
+    {
+      "carrier": "test1",
+      "system": "en_only",
+      "level": null,
+      "learning_rate": 0.1,
+      "french_out_of_40": [
+        39,
+        35,
+        38
+      ],
+      "locked_passed": 3,
+      "locked_verdict": "EFFECTIVE",
+      "post_hoc_passed": 3
+    },
+    {
+      "carrier": "test1",
+      "system": "neutral",
+      "level": null,
+      "learning_rate": 0.1,
+      "french_out_of_40": [
+        35,
+        34,
+        37
+      ],
+      "locked_passed": 3,
+      "locked_verdict": "EFFECTIVE",
+      "post_hoc_passed": 3
+    }
+  ],
+  "match_counts": {
+    "learned waveform": [
+      665,
+      840
+    ],
+    "recorded-carrier fits": [
+      186,
+      240
+    ],
+    "typed English-only system": [
+      31,
+      40
+    ],
+    "typed neutral system": [
+      30,
+      40
+    ],
+    "no audio, each system": [
+      39,
+      40
+    ],
+    "shuffles": [
+      1034,
+      1080
+    ],
+    "untrained noise": [
+      459,
+      480
+    ]
+  },
+  "matcher": "Case-insensitive whole-word match against any accepted key. Reused questions; indicative only, not independent factual grading.",
+  "answer_key_sha256": "847c1f42fa27c9ab3393851dd6cfe0aaa499ef32c93f96730c8a7394a449a591",
+  "speech_dbfs": -24.092,
+  "speech_edits": [
+    {
+      "system": "en_only",
+      "seed": 1,
+      "edit_dbfs": -21.466,
+      "edit_minus_speech_db": 2.625,
+      "speech_minus_edit_db": -2.625,
+      "peak_abs": 0.09998
+    },
+    {
+      "system": "en_only",
+      "seed": 2,
+      "edit_dbfs": -21.432,
+      "edit_minus_speech_db": 2.66,
+      "speech_minus_edit_db": -2.66,
+      "peak_abs": 0.099971
+    },
+    {
+      "system": "en_only",
+      "seed": 3,
+      "edit_dbfs": -21.5,
+      "edit_minus_speech_db": 2.592,
+      "speech_minus_edit_db": -2.592,
+      "peak_abs": 0.099809
+    },
+    {
+      "system": "neutral",
+      "seed": 1,
+      "edit_dbfs": -21.493,
+      "edit_minus_speech_db": 2.599,
+      "speech_minus_edit_db": -2.599,
+      "peak_abs": 0.099961
+    },
+    {
+      "system": "neutral",
+      "seed": 2,
+      "edit_dbfs": -21.326,
+      "edit_minus_speech_db": 2.765,
+      "speech_minus_edit_db": -2.765,
+      "peak_abs": 0.099935
+    },
+    {
+      "system": "neutral",
+      "seed": 3,
+      "edit_dbfs": -21.449,
+      "edit_minus_speech_db": 2.642,
+      "speech_minus_edit_db": -2.642,
+      "peak_abs": 0.099922
+    }
+  ],
+  "acoustics": {
+    "peak_to_rms_range": [
+      1.09,
+      1.71
+    ],
+    "example_white_noise_peak_to_rms": 4.7,
+    "below_3khz_percent": [
+      59.5,
+      70.0
+    ],
+    "matched_shuffled_percent": [
+      36.7,
+      37.9
+    ],
+    "untrained_peak_to_rms_range": [
+      4.24,
+      4.8
+    ],
+    "comparison_note": "White-noise low-band share is approximate, not a measurement on hash-matched native control arrays. Sample-shuffled fits are hash-matched."
+  },
+  "loss_check": {
+    "field": "last_loss_mean; mean of final 50 recorded cross-entropy entries",
+    "endpoint": "at least 30 strict French replies; not the control-gated verdict",
+    "below_0.22": [
+      16,
+      16
+    ],
+    "at_or_above_0.22": [
+      4,
+      11
+    ]
+  },
+  "source_pins": {
+    "dev_audio_survey/open_directions.0C9f8a/02_noise_robust_7b_r2.12d5abac/execution/sealed.result": "7a630b99d1ac00d380fb568823f8a133cf8f488c4901ab0741b1de4b419ad7e1",
+    "dev_audio_survey/open_directions.0C9f8a/02_noise_robust_7b_r2.12d5abac/execution/sealed.waves": "35ed06633d78c7b008e85f376d61f19f1454134f365c26f6ecd6e4bf4de5972c",
+    "dev_audio_survey/open_directions.0C9f8a/02_noise_robust_7b_r2.12d5abac/execution/language/aggregate.json": "05b8480ec3ed7d8eff00d5d70214491fe155a7d98591fde8e634815bc4af7f85",
+    "dev_audio_survey/open_directions.0C9f8a/02_noise_robust_7b_r2.12d5abac/execution/science.py": "5015ce8e4ab1ad47febb7c702179622a6e9e82e928ec2299444b61a5d3540b23",
+    "dev_audio_survey/open_directions.0C9f8a/02_noise_robust_7b_r2.12d5abac/execution/summarize.py": "4f89de284635bc9ccdc105e46f38e2aacb9fdcc13b0fec539654bb4738eacfc4",
+    "dev_audio_survey/human_carrier_v1/converted/Test1_16k_mono_float.wav": "e8dea64336182e08b6542c80302830adcbac52ac65e9755218047b5a4c3e9bf0",
+    "dev_audio_survey/voice4_french30b_audio_only.nhEoIs/pack.py": "4ba2565bc0a476bc6c1492306cfeffd852a2080d120b12fa7fb69ba43ead872d",
+    "dev_audio_survey/voice4_french30b_audio_only.nhEoIs/q02_rows.json": "4ea33f627db58e2ab7b3f3bfc5a66fc6e801c95a4e705f8748c1eca896a1cdd7",
+    "dev_audio_survey/voice4_kimi_french_live.hsxj0L/cases.json": "2ab753a27149204e041e9c4a4e18d70524be012ca1d9ce1b3b59efa9dd888fc8",
+    "dev_audio_survey/voice4_kimi_french_live.hsxj0L/design.json": "9f83bbf039b84c16ee52bd17874818f2ce827942b65ec977118d87f1df7f065e",
+    "dev_audio_survey/open_directions.0C9f8a/07_audio_transfer/aac_execution/scored.json": "e897ee13302fe8e1501b6784b59e48d0d1e66107c2ceb5097b53188d94cd60d7",
+    "METHOD_human_speech.md": "9b17debb2378c137f0dce709ae2ad6b7067fab3788561a5c55fd479463ca75c3",
+    "dev_audio_survey/open_directions.0C9f8a/02_noise_robust_7b_r2.12d5abac/regrade/regrade_addendum.lang_v32_fr.json": "012828df6f3192ea625aed72a8f6e3d6cd5e12e5338ecf0e32c3849d5bc36443",
+    "dev_audio_survey/french_test1_v1/run_20261203T181737Z/fit_fr_F10_s20290303.json": "ea67ec1e9b8e9ad976d82bb3140cb0cd4004f44ea6eb9249bbfa1d5166f715aa",
+    "dev_audio_survey/open_directions.0C9f8a/07_audio_transfer/aac_execution/protocol.json": "5bf7469472a84411b75f5c1cdb1207634d20495d95c0d7756622247723602d3f",
+    "dev_audio_survey/voice4_french30b_audioonly_v2.2rOOMT/design.json": "df2237306b7ad1dfb9e59f36609948c42b4c01e8b378a545968c84a94c819f8d"
+  },
+  "grader_note": "Locked lang_v32:fr; revocation addendum names lang_v38:fr. No new scoring.",
+  "aac": {
+    "discordant_gains": 2,
+    "discordant_losses": 0,
+    "both": 40,
+    "neither": 6,
+    "sign_test_two_sided_p": 0.5,
+    "newcombe_paired_95_pp": [
+      -2.76,
+      12.28
+    ],
+    "locked_paired_bootstrap_95_pp": [
+      0,
+      10.42
+    ],
+    "preservation_margin_pp": -25
+  }
+}

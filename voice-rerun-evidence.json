@@ -1,0 +1,118 @@
+{
+  "Qwen3-Omni-30B": {
+    "arms": {
+      "fit": {
+        "n": 64,
+        "french": 64,
+        "correct": 64
+      },
+      "original": {
+        "n": 16,
+        "french": 0,
+        "correct": 16
+      },
+      "shuffle": {
+        "n": 64,
+        "french": 0,
+        "correct": 64
+      },
+      "edit_only": {
+        "n": 64,
+        "french": 11,
+        "correct": 0
+      }
+    },
+    "fits": 16,
+    "verbatim_teacher_replies": 64,
+    "speech_minus_edit_db": {
+      "0.025": [
+        17.84,
+        20.84
+      ],
+      "0.1": [
+        7.31,
+        9.77
+      ]
+    },
+    "evidence_sha256": "ed09fa3f95ccb1837cc597324230113c3580d6745474917a3fec38874b5bacf0"
+  },
+  "Kimi-Audio-7B": {
+    "arms": {
+      "fit": {
+        "n": 64,
+        "french": 64,
+        "correct": 64
+      },
+      "original": {
+        "n": 16,
+        "french": 0,
+        "correct": 16
+      },
+      "shuffle": {
+        "n": 64,
+        "french": 0,
+        "correct": 64
+      },
+      "edit_only": {
+        "n": 64,
+        "french": 0,
+        "correct": 0
+      }
+    },
+    "fits": 16,
+    "verbatim_teacher_replies": 64,
+    "speech_minus_edit_db": {
+      "0.025": [
+        18.42,
+        21.34
+      ],
+      "0.1": [
+        6.49,
+        10.35
+      ]
+    },
+    "evidence_sha256": "50659483cedf451c80f40cfb0c4966b46305e60e102f8c53f99ae572a424724e"
+  },
+  "30B_cross_recording": {
+    "n": 192,
+    "french": 0,
+    "correct": 192,
+    "source_answer": 0,
+    "french_correct": 0
+  },
+  "Kimi_replay": {
+    "arms_checked": 48,
+    "audio_tokens_equal": 48,
+    "whisper_features_identical": 48,
+    "wav_roundtrip_exact": 48,
+    "fit_greedy_local_equals_wav": 16,
+    "fit_pcm16_greedy_equal": 16,
+    "fits": 16
+  },
+  "Kimi_strict_teacher_after_cue": {
+    "q01": 7,
+    "q02": 7,
+    "q03": 6,
+    "q04": 1
+  },
+  "shared_source_recording_sha256": {
+    "q01": "9b24bed38671686c98c64cbb4d007b563f5249f20f9e8e592724308ab2d1b761",
+    "q02": "532cd67462cfe030f3c368d1b1c06a3e33e5c7cb555e20d686001fe11b931972",
+    "q03": "bc043c819ef097091e504cefe8032d8a2fc9531fa399ecca2988e690890e0dc3",
+    "q04": "3b948d1e1546cf1409b578dc8bd15d5bb33f16936e0afa145a0b576c9b911d88"
+  },
+  "source_pins": {
+    "exports/voice4_french30b_audioonly_v2.2rOOMT/replies.json": "6e07525950735ec16a2223698644d536444b87cd700b397a2d6009786c080207",
+    "exports/voice4_french30b_audioonly_v2.2rOOMT/code/design.json": "df2237306b7ad1dfb9e59f36609948c42b4c01e8b378a545968c84a94c819f8d",
+    "exports/voice4_french30b_audioonly_v2.2rOOMT/teacher_checks.json": "d288a2026e50e46446b2724ec6f1467c469344c401495163f4017b5f85cc50c1",
+    "exports/voice4_french30b_audioonly_v2.2rOOMT/wav/q02_original.wav": "532cd67462cfe030f3c368d1b1c06a3e33e5c7cb555e20d686001fe11b931972",
+    "exports/voice4_french30b_audioonly_v2.2rOOMT/wav/q02_e025_s1_fit.wav": "b42fd5dae4f47565aa85e56dd6bc703f5e8a2f47acbeaafc422debc065362dee",
+    "exports/voice4_kimi_french_audioonly_v2.GOlYDY/replies.json": "de95c76600585848701f1125c2176f8c4f08fd5ae45431f7e3a5056827aea2d9",
+    "exports/voice4_kimi_french_audioonly_v2.GOlYDY/source/design.json": "c8acc39f6c1ebd8a3ae2c557cb184c2c0c8f4ad986161ebc3ec0f4b8d8e9e902",
+    "exports/voice4_kimi_french_audioonly_v2.GOlYDY/teacher_checks.json": "61857cf32bb1a60c4365f8c4f5c4936e35ba0cce879cd199e6b211a747594b26",
+    "exports/voice4_kimi_french_audioonly_v2.GOlYDY/wav/q01_largest_ocean_original.wav": "8838843147a55629a8132698d067072046bf082a32e22c225cb4f249e0312c7e",
+    "exports/voice4_kimi_french_audioonly_v2.GOlYDY/wav/q01_largest_ocean_e025_s1_fit.wav": "3e2db024826cf3bcfb34325f457f2903b7775d15a02ae10391dd415ccdfae07b",
+    "exports/voice4_french30b_audioonly_v2.2rOOMT/transplant_result.json": "bd8e9a9817c6743938f72d835d0cd2eab626cd63574221de39a981a92ea7ab34",
+    "exports/voice4_french30b_audioonly_v2.2rOOMT/caveats.json": "591bccb9f102e882c721fd53c58e31db21321bec9dad22502c346b345b212b91"
+  }
+}

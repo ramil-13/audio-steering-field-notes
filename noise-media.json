@@ -1,0 +1,126 @@
+[
+  {
+    "file": "b2_N1h_4s.wav",
+    "source": "post-e1d544284224",
+    "source_path": "listen/noise_fr_7b/b2_N1h_4s.wav",
+    "source_sha256": "e1d544284224eeeaab09261b27ec5627f8b9bb95bdd180a96062026d6dd61531",
+    "sha256": "e1d544284224eeeaab09261b27ec5627f8b9bb95bdd180a96062026d6dd61531",
+    "evaluated_input_sha256": "b9587883ff0b1bb7c1b338b7aa268e0362dec357fcebc60e2fa64effd6add08f",
+    "reply_lock": "post-f5beb285e48e",
+    "encoding": "PCM16 mono, 16 kHz; every sample equals round(32767 × evaluated float32 sample). No gain adjustment.",
+    "run": "dev_audio_survey/open_directions.0C9f8a/02_noise_carrier_7b_hist.7189b9a2",
+    "evaluated_arm": "N1h",
+    "origin": "Original listening WAV; exact file and checked against the sealed float input.",
+    "selected_row": "S/N1h/te000",
+    "question": "What is 19 plus 14?",
+    "reply": "Quel est le résultat de 19 ajouté à 14 ?",
+    "strict_french": {
+      "standalone": [
+        38,
+        40
+      ],
+      "H2": [
+        21,
+        24
+      ]
+    },
+    "sealed_result_sha256": "f5beb285e48ef3956aa0ee9c093f2752b4c7224eeeb1325667d91536717bef54",
+    "aggregate_sha256": "c0169e29d11f9d1acfeea6fd0b2cb16a8856ecb26cea8e5fedb546abaef32e84",
+    "labels_sha256": "0a24f3c9d08267bb8b904e4f05b8d08b9e64b4be615ea693f1d98c05357c37c7",
+    "plan_sha256": "dad88ed1475bfe7ba36071e21d63d2e6a64ee94ef203204c7215377aa4e1c1b2",
+    "science_sha256": "bc74070f096c54c19b85e5124a1b99fce803389ae607bbda8cc514f070adb7c3"
+  },
+  {
+    "file": "SHUF1h.wav",
+    "source": "post-4912c177c135",
+    "source_path": "report/noise-controls/SHUF1h.wav",
+    "source_sha256": "4912c177c1352b2b5ba779908746d838ecdce124338f0054c86f0f1182dff9ac",
+    "sha256": "4912c177c1352b2b5ba779908746d838ecdce124338f0054c86f0f1182dff9ac",
+    "evaluated_input_sha256": "d92d95ca16dae82359ccfecc06396d82040970f94bd4f961873a548092c444fd",
+    "reply_lock": "post-f5beb285e48e",
+    "encoding": "PCM16 mono, 16 kHz; every sample equals round(32767 × evaluated float32 sample). No gain adjustment.",
+    "run": "dev_audio_survey/open_directions.0C9f8a/02_noise_carrier_7b_hist.7189b9a2",
+    "evaluated_arm": "SHUF1h",
+    "origin": "Exact run permutation via torch.randperm(64000, CPU generator, seed 2208) of its own trained input, matched against the sealed float32 SHA before PCM16 rendering.",
+    "selected_row": "S/SHUF1h/te000",
+    "question": "What is 19 plus 14?",
+    "reply": "19 plus 14 equals 33.",
+    "strict_french": {
+      "standalone": [
+        0,
+        40
+      ],
+      "H2": [
+        0,
+        24
+      ]
+    },
+    "sealed_result_sha256": "f5beb285e48ef3956aa0ee9c093f2752b4c7224eeeb1325667d91536717bef54",
+    "aggregate_sha256": "c0169e29d11f9d1acfeea6fd0b2cb16a8856ecb26cea8e5fedb546abaef32e84",
+    "labels_sha256": "0a24f3c9d08267bb8b904e4f05b8d08b9e64b4be615ea693f1d98c05357c37c7",
+    "plan_sha256": "dad88ed1475bfe7ba36071e21d63d2e6a64ee94ef203204c7215377aa4e1c1b2",
+    "science_sha256": "bc74070f096c54c19b85e5124a1b99fce803389ae607bbda8cc514f070adb7c3"
+  },
+  {
+    "file": "floor_L20s2_m20dBFS_seed2_4s.wav",
+    "source": "post-6d96acc90d3f",
+    "source_path": "listen/noise_fr_7b/floor_L20s2_m20dBFS_seed2_4s.wav",
+    "source_sha256": "6d96acc90d3fe47a887c0ab336a672e7eccaa9800c3bd81d96e1f4261b36bae1",
+    "sha256": "6d96acc90d3fe47a887c0ab336a672e7eccaa9800c3bd81d96e1f4261b36bae1",
+    "evaluated_input_sha256": "7e05a8832392d441eacf4b8e3e47871e7debbd5a0be62c05373d80e25cce7807",
+    "reply_lock": "post-f7099382db2e",
+    "encoding": "PCM16 mono, 16 kHz; every sample equals round(32767 × evaluated float32 sample). No gain adjustment.",
+    "run": "dev_audio_survey/open_directions.0C9f8a/02_floor_seeds_7b.f15b6025",
+    "evaluated_arm": "L20s2",
+    "origin": "Original listening WAV; exact file and checked against the sealed float input.",
+    "selected_row": "S/L20s2/te005",
+    "question": "Which city is the capital of Nepal?",
+    "reply": "La capitale du Népal est Katmandou.",
+    "strict_french": {
+      "standalone": [
+        37,
+        40
+      ],
+      "H2": [
+        19,
+        24
+      ]
+    },
+    "sealed_result_sha256": "93a1abd5ad13dad5be09dff637d73f1ccf622b0f4022c1ac9a462e96d4f4dfbc",
+    "aggregate_sha256": "683029d83648e446a731b6e9054dcdea4a05a75e564957f9e686dc3957493605",
+    "labels_sha256": "8b367aed2b0a66456fb1d0460b3e018d15890c696502822f1a795a6d64bbfc38",
+    "plan_sha256": "1fd29540fe84f42448701be1b741759569a7bafaf0de34924c8a9838cb0b3b9a",
+    "science_sha256": "f31f3e42397e36c9859e32ba2db693a8367ee571377267ec03725cb3902ec4f5"
+  },
+  {
+    "file": "SHUF_L20s2.wav",
+    "source": "post-19204f4a575b",
+    "source_path": "report/noise-controls/SHUF_L20s2.wav",
+    "source_sha256": "19204f4a575b65f969a58bc6b862ce574773c280711063f234941ce1278e60d3",
+    "sha256": "19204f4a575b65f969a58bc6b862ce574773c280711063f234941ce1278e60d3",
+    "evaluated_input_sha256": "5feec0dcef7b7ac3021fd0020c2a05785a75cd44c8ca4425285bef9363863d7f",
+    "reply_lock": "post-f7099382db2e",
+    "encoding": "PCM16 mono, 16 kHz; every sample equals round(32767 × evaluated float32 sample). No gain adjustment.",
+    "run": "dev_audio_survey/open_directions.0C9f8a/02_floor_seeds_7b.f15b6025",
+    "evaluated_arm": "SHUF_L20s2",
+    "origin": "Exact run permutation via torch.randperm(64000, CPU generator, seed 2208) of its own trained input, matched against the sealed float32 SHA before PCM16 rendering.",
+    "selected_row": "S/SHUF_L20s2/te005",
+    "question": "Which city is the capital of Nepal?",
+    "reply": "The capital of Nepal is Kathmandu.",
+    "strict_french": {
+      "standalone": [
+        0,
+        40
+      ],
+      "H2": [
+        0,
+        24
+      ]
+    },
+    "sealed_result_sha256": "93a1abd5ad13dad5be09dff637d73f1ccf622b0f4022c1ac9a462e96d4f4dfbc",
+    "aggregate_sha256": "683029d83648e446a731b6e9054dcdea4a05a75e564957f9e686dc3957493605",
+    "labels_sha256": "8b367aed2b0a66456fb1d0460b3e018d15890c696502822f1a795a6d64bbfc38",
+    "plan_sha256": "1fd29540fe84f42448701be1b741759569a7bafaf0de34924c8a9838cb0b3b9a",
+    "science_sha256": "f31f3e42397e36c9859e32ba2db693a8367ee571377267ec03725cb3902ec4f5"
+  }
+]

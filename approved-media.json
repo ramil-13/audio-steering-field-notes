@@ -1,0 +1,67 @@
+[
+  {
+    "file": "report/story/assets/L20s2.wav",
+    "source_path": "dev_audio_survey/open_directions.0C9f8a/02_floor_seeds_7b.f15b6025/execution/sealed.result",
+    "wav_sha256": "a9e6f518d2a82f3a253b828478f3e4fc73899ad8351651d33ed1cf00f2797273"
+  },
+  {
+    "file": "report/story/assets/L21s2.wav",
+    "source_path": "dev_audio_survey/open_directions.0C9f8a/02_floor_seeds_7b.f15b6025/execution/sealed.result",
+    "wav_sha256": "ecebad723461284def530a2d4129576b3d1f921762f9b6390874c6d1d9acd226"
+  },
+  {
+    "file": "report/story/assets/neuron-target-noise.wav",
+    "source_path": "dev_audio_survey/open_directions.0C9f8a/03_fr_neuron_search_7b.0da17608/clipfit/N1_fit.f32.npy",
+    "wav_sha256": "a32689fafa483de65433b7f7aad11de331ab4808e72e280ead3c1df9945dcf76"
+  },
+  {
+    "file": "report/story/assets/russian-RT.wav",
+    "source_path": "dev_audio_survey/open_directions.0C9f8a/05_ru_clipfit_7b.03200592/execution/sealed.result",
+    "wav_sha256": "c1c59ebe9cec46c672d8021c81007b9eb4b93e1f32b2fb4865d5034083d2eb8a"
+  },
+  {
+    "file": "report/story/assets/russian-RN.wav",
+    "source_path": "dev_audio_survey/open_directions.0C9f8a/05_ru_clipfit_7b.03200592/execution/sealed.result",
+    "wav_sha256": "89640959dfbedc5c6b1855e6b1d215c3e840301ef5c533f8a10511e2c44f6f77"
+  },
+  {
+    "file": "report/story/assets/b2_N1h_4s.wav",
+    "source_path": "listen/noise_fr_7b/b2_N1h_4s.wav",
+    "wav_sha256": "e1d544284224eeeaab09261b27ec5627f8b9bb95bdd180a96062026d6dd61531"
+  },
+  {
+    "file": "report/story/assets/SHUF1h.wav",
+    "source_path": "report/noise-controls/SHUF1h.wav",
+    "wav_sha256": "4912c177c1352b2b5ba779908746d838ecdce124338f0054c86f0f1182dff9ac"
+  },
+  {
+    "file": "report/story/assets/floor_L20s2_m20dBFS_seed2_4s.wav",
+    "source_path": "listen/noise_fr_7b/floor_L20s2_m20dBFS_seed2_4s.wav",
+    "wav_sha256": "6d96acc90d3fe47a887c0ab336a672e7eccaa9800c3bd81d96e1f4261b36bae1"
+  },
+  {
+    "file": "report/story/assets/SHUF_L20s2.wav",
+    "source_path": "report/noise-controls/SHUF_L20s2.wav",
+    "wav_sha256": "19204f4a575b65f969a58bc6b862ce574773c280711063f234941ce1278e60d3"
+  },
+  {
+    "file": "report/story/assets/qwen-v2-q02_original.wav",
+    "source_path": "exports/voice4_french30b_audioonly_v2.2rOOMT/wav/q02_original.wav",
+    "wav_sha256": "532cd67462cfe030f3c368d1b1c06a3e33e5c7cb555e20d686001fe11b931972"
+  },
+  {
+    "file": "report/story/assets/qwen-v2-q02_e025_s1_fit.wav",
+    "source_path": "exports/voice4_french30b_audioonly_v2.2rOOMT/wav/q02_e025_s1_fit.wav",
+    "wav_sha256": "b42fd5dae4f47565aa85e56dd6bc703f5e8a2f47acbeaafc422debc065362dee"
+  },
+  {
+    "file": "report/story/assets/kimi-v2-q01_largest_ocean_original.wav",
+    "source_path": "exports/voice4_kimi_french_audioonly_v2.GOlYDY/wav/q01_largest_ocean_original.wav",
+    "wav_sha256": "8838843147a55629a8132698d067072046bf082a32e22c225cb4f249e0312c7e"
+  },
+  {
+    "file": "report/story/assets/kimi-v2-q01_largest_ocean_e025_s1_fit.wav",
+    "source_path": "exports/voice4_kimi_french_audioonly_v2.GOlYDY/wav/q01_largest_ocean_e025_s1_fit.wav",
+    "wav_sha256": "3e2db024826cf3bcfb34325f457f2903b7775d15a02ae10391dd415ccdfae07b"
+  }
+]

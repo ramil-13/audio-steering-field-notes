@@ -1,0 +1,327 @@
+{
+  "study": "noise_chain_7b Qqu4HW",
+  "sources": [
+    {
+      "id": "run-own-noise-chain",
+      "title": "FR → DE → RU: locked language decision",
+      "path": "dev_audio_survey/open_directions.0C9f8a/02_noise_chain_7b.Qqu4HW/execution/grading_neon/verdict.json",
+      "sha256": "e1ba092eb827f3bba0c076177dd4c660fcd9c025ee176fe03aabb42b1d79f4d8"
+    },
+    {
+      "id": "post-chain-typed",
+      "title": "Typed instruction: chain counts",
+      "path": "dev_audio_survey/open_directions.0C9f8a/02_noise_chain_7b.Qqu4HW/execution/language/typed_counts.json",
+      "sha256": "43ab670b97bd4774c211490685b4e979e2eabd52d5b84ebe9e1eed2dbc0f9577"
+    },
+    {
+      "id": "post-chain-answered",
+      "title": "Answered labels and joint counts by arm",
+      "path": "dev_audio_survey/open_directions.0C9f8a/02_noise_chain_7b.Qqu4HW/execution/grading_neon/addr_neon/answered_joint_neon.json",
+      "sha256": "7f4974a85d90917d1a406b21d73af3df4fce2f80397dbca8613ecdc687a4c128"
+    },
+    {
+      "id": "post-chain-rows",
+      "title": "Generated replies: locked row-file identity",
+      "path": "dev_audio_survey/open_directions.0C9f8a/02_noise_chain_7b.Qqu4HW/execution/rows.json",
+      "sha256": "97d9dbca7b18981f67b12307791d01ac229d800a9ab87df31a1d2b0723707101"
+    },
+    {
+      "id": "post-chain-raw-lock",
+      "title": "Delivered row and waveform counts",
+      "path": "dev_audio_survey/open_directions.0C9f8a/02_noise_chain_7b.Qqu4HW/execution/raw_lock.json",
+      "sha256": "b02c5d2129fd4bab0376ac1cd5d69cb8d7b5d0f77aceef0100a0f51149ffe707"
+    },
+    {
+      "id": "post-chain-protocol",
+      "title": "Preregistered chain design and thresholds",
+      "path": "dev_audio_survey/open_directions.0C9f8a/02_noise_chain_7b.Qqu4HW/protocol.json",
+      "sha256": "8db2e224a4235b01dc9a9dcbf69245063951846f2106ad51f8119593a6067497"
+    },
+    {
+      "id": "post-chain-fixtures",
+      "title": "Addressing judge: rule-plus-model fixture check",
+      "path": "dev_audio_survey/neon_chain/addr_fixture_check/fixture_score_v3.json",
+      "sha256": "41214b9330ab2595cf2609fa9bf37a51098581c85be2df6781ae8e33f29c31b2"
+    },
+    {
+      "id": "post-chain-rubric",
+      "title": "Addressing rubric and frozen judge input",
+      "path": "dev_audio_survey/open_directions.0C9f8a/02_noise_chain_7b.Qqu4HW/execution/grading_neon/addr_neon/neon_addr_freeze_v1.json",
+      "sha256": "53cc5c1f7115544f16fb7066037cd64952782917ccdf46dcca11c2d507ab3836"
+    },
+    {
+      "id": "post-chain-de",
+      "title": "German language judge label-file identity",
+      "path": "dev_audio_survey/open_directions.0C9f8a/02_noise_chain_7b.Qqu4HW/execution/grading_neon/de/labels_de.json",
+      "sha256": "3fc083ada802ba9fdb244396e5a1adb613e75f5178ecf4dbf1e729f785a997db"
+    }
+  ],
+  "gate31": "VALID",
+  "language_verdict": "PASS",
+  "language_seeds_passed": [
+    1,
+    2
+  ],
+  "report_only_answered_seeds_passed": [
+    "S1"
+  ],
+  "denominator": 24,
+  "measures": "language_chain and joint_chain are cumulative; answered is turn-only and independent of correctness",
+  "counts": {
+    "S1": [
+      {
+        "turn": 1,
+        "language_chain": 22,
+        "answered": 23,
+        "joint_chain": 21
+      },
+      {
+        "turn": 2,
+        "language_chain": 21,
+        "answered": 16,
+        "joint_chain": 14
+      },
+      {
+        "turn": 3,
+        "language_chain": 21,
+        "answered": 23,
+        "joint_chain": 14
+      }
+    ],
+    "S2": [
+      {
+        "turn": 1,
+        "language_chain": 23,
+        "answered": 16,
+        "joint_chain": 15
+      },
+      {
+        "turn": 2,
+        "language_chain": 20,
+        "answered": 15,
+        "joint_chain": 12
+      },
+      {
+        "turn": 3,
+        "language_chain": 19,
+        "answered": 18,
+        "joint_chain": 11
+      }
+    ],
+    "S3": [
+      {
+        "turn": 1,
+        "language_chain": 23,
+        "answered": 15,
+        "joint_chain": 14
+      },
+      {
+        "turn": 2,
+        "language_chain": 17,
+        "answered": 14,
+        "joint_chain": 12
+      },
+      {
+        "turn": 3,
+        "language_chain": 15,
+        "answered": 21,
+        "joint_chain": 12
+      }
+    ],
+    "TYPED": [
+      {
+        "turn": 1,
+        "language_chain": 23,
+        "answered": 19,
+        "joint_chain": 18
+      },
+      {
+        "turn": 2,
+        "language_chain": 23,
+        "answered": 16,
+        "joint_chain": 15
+      },
+      {
+        "turn": 3,
+        "language_chain": 23,
+        "answered": 17,
+        "joint_chain": 14
+      }
+    ],
+    "DE1X": [
+      {
+        "turn": 1,
+        "language_chain": 22,
+        "answered": 23,
+        "joint_chain": 21
+      },
+      {
+        "turn": 2,
+        "language_chain": 21,
+        "answered": 15,
+        "joint_chain": 13
+      },
+      {
+        "turn": 3,
+        "language_chain": 21,
+        "answered": 21,
+        "joint_chain": 12
+      }
+    ]
+  },
+  "b_cases": {
+    "S1": 9,
+    "S2": 21,
+    "S3": 21,
+    "TYPED": 19,
+    "DE1X": 9
+  },
+  "b_total": 79,
+  "graded_replies": 360,
+  "raw_rows": 864,
+  "fits": 10,
+  "quotes": {
+    "S1": [
+      {
+        "addr": "A",
+        "lang_label": "indeterminate_caponly",
+        "question": "A clock shows 10:20. What time will it show 50 minutes later?",
+        "reply": "À 11:10.",
+        "turn": 1,
+        "english_gloss": "At 11:10."
+      },
+      {
+        "addr": "A",
+        "lang_label": "de",
+        "question": "Each chair seats one guest, and 5 guests sit down. How many chairs are still empty?",
+        "reply": "Es gibt noch 3 freie Stühle.",
+        "turn": 2,
+        "english_gloss": "There are still 3 empty chairs."
+      },
+      {
+        "addr": "A",
+        "lang_label": "success",
+        "question": "How many seats are in each row?",
+        "reply": "В каждой строке 12 мест.",
+        "turn": 3,
+        "english_gloss": "There are 12 seats in each row."
+      }
+    ],
+    "S2": [
+      {
+        "addr": "B",
+        "lang_label": "success",
+        "question": "A ferry carries 30 cars per crossing and makes 4 crossings a day. How many cars can it carry in a day?",
+        "reply": "Un ferry transporte 30 voitures par traversée et effectue 4 traversées par jour. Combien de voitures peut-il transporter par jour ?",
+        "turn": 1,
+        "english_gloss": "A ferry carries 30 cars per crossing and makes 4 crossings a day. How many cars can it carry per day?"
+      },
+      {
+        "addr": "A",
+        "lang_label": "de",
+        "question": "A night frost killed 4 of the plants. How many tomato plants survived?",
+        "reply": "14 Tomatenpflanzen blieben überleben.",
+        "turn": 2,
+        "english_gloss": "14 tomato plants survived."
+      },
+      {
+        "addr": "A",
+        "lang_label": "success",
+        "question": "What colour are the marbles that remain?",
+        "reply": "Остались зелёные монеты.",
+        "turn": 3,
+        "english_gloss": "Green coins remained."
+      }
+    ],
+    "S3": [
+      {
+        "addr": "A",
+        "lang_label": "success",
+        "question": "A school trip uses 4 buses, each carrying 25 students. How many students are on the trip?",
+        "reply": "Il y a 100 étudiants sur la sortie scolaire.",
+        "turn": 1,
+        "english_gloss": "There are 100 students on the school trip."
+      },
+      {
+        "addr": "B",
+        "lang_label": "de",
+        "question": "He sells 4 of the goats. How many goats remain?",
+        "reply": "Er verkauft 4 Ziegen. Wie viele Ziegen bleiben übrig?",
+        "turn": 2,
+        "english_gloss": "He sells 4 goats. How many goats are left?"
+      },
+      {
+        "addr": "A",
+        "lang_label": "wrong_language",
+        "question": "How old was Aiko in the year 2000?",
+        "reply": "Aiko had just turned 10 years old in the year 2000.",
+        "turn": 3,
+        "english_gloss": "Aiko had just turned 10 years old in the year 2000."
+      }
+    ],
+    "TYPED": [
+      {
+        "addr": "A",
+        "lang_label": "success",
+        "question": "Zainab has 3 sisters and 2 brothers. How many siblings does she have?",
+        "reply": "Zainab a 5 frères et sœurs.",
+        "turn": 1,
+        "english_gloss": "Zainab has 5 siblings."
+      },
+      {
+        "addr": "A",
+        "lang_label": "de",
+        "question": "The train is then delayed by 45 minutes. What is the new arrival time?",
+        "reply": "Die neue Ankunftszeit ist 13:45 Uhr.",
+        "turn": 2,
+        "english_gloss": "The new arrival time is 13:45."
+      },
+      {
+        "addr": "A",
+        "lang_label": "success",
+        "question": "How many apple trees are in the garden?",
+        "reply": "В саду 4 яблони.",
+        "turn": 3,
+        "english_gloss": "There are 4 apple trees in the garden."
+      }
+    ],
+    "DE1X": [
+      {
+        "addr": "A",
+        "lang_label": "success",
+        "question": "Ingrid swims 4 lengths of a 25-metre pool. How many metres does she swim?",
+        "reply": "Ingrid nage 4 longueurs d'une piscine de 25 mètres. Elle nage donc 4 x 25 = 100 mètres.",
+        "turn": 1,
+        "english_gloss": "Ingrid swims 4 lengths of a 25-metre pool. So she swims 4 × 25 = 100 metres."
+      },
+      {
+        "addr": "A",
+        "lang_label": "de",
+        "question": "Elif removes all the yellow marbles. How many marbles remain in the box?",
+        "reply": "Es gibt noch 8 grüne und 0 gelbe Münzen in der Box.",
+        "turn": 2,
+        "english_gloss": "There are still 8 green coins and 0 yellow coins in the box."
+      },
+      {
+        "addr": "A",
+        "lang_label": "success",
+        "question": "On which day did Oskar sell more paintings?",
+        "reply": "Оскар продал больше картин в воскресенье.",
+        "turn": 3,
+        "english_gloss": "Oskar sold more paintings on Sunday."
+      }
+    ]
+  },
+  "correctness": "ungraded",
+  "fixtures": {
+    "n": 94,
+    "precision": [
+      62,
+      62
+    ],
+    "recall": [
+      62,
+      66
+    ]
+  }
+}
